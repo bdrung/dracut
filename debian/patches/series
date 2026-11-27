@@ -1,6 +1,0 @@
-fix-systemd-networkd-populate-resolv.conf-via-initrd-reso.patch
-fix-systemd-networkd-order-wait-online-before-nss-lookup..patch
-test-CHRONY-use-local-chronyd-on-host-instead-of-Internet.patch
-feat-udev-rules-install-80-thunderbolt.rules.patch
-test-CHRONY-check-chrony-startup-by-probing-NTP.patch
-test-UEFI-use-the-architecture-specific-EFI-boot-path.patch
