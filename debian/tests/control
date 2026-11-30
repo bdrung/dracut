@@ -31,7 +31,7 @@ Depends: dracut-test,
          systemd-tpm,
          systemd-ukify
 
-Tests: 20-storage, 26-enc-raid-lvm
+Tests: 20-storage, 22-enc-raid-lvm
 Architecture: !armel !armhf !i386 !riscv64
 Restrictions: allow-stderr, needs-root
 Depends: cryptsetup, dracut-test, lvm2, mdadm, systemd-cryptsetup
