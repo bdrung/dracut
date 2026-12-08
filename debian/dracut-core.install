@@ -91,6 +91,7 @@ usr/lib/dracut/modules.d/70ppcmac
 usr/lib/dracut/modules.d/70qcom-adsp
 usr/lib/dracut/modules.d/70qemu
 usr/lib/dracut/modules.d/71overlayfs-crypt
+usr/lib/dracut/modules.d/71systemd-cryptenroll
 usr/lib/dracut/modules.d/71systemd-cryptsetup
 usr/lib/dracut/modules.d/73crypt-gpg
 usr/lib/dracut/modules.d/73crypt-loop
