@@ -9,7 +9,8 @@ Tests: 10-basic,
        15-busybox,
        40-systemd,
        42-systemd-initrd,
-       43-kernel-install
+       43-kernel-install,
+       47-systemd-shutdown
 Architecture: !armel !armhf !i386
 Restrictions: allow-stderr, needs-root
 Depends: dracut-test
