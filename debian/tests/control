@@ -103,6 +103,11 @@ Depends: dmsetup,
          systemd-cryptsetup,
          systemd-repart
 
+Tests: 48-systemd-veritysetup
+Architecture: !armel !armhf !i386
+Restrictions: allow-stderr, needs-root
+Depends: cryptsetup, dracut-test, systemd-cryptsetup
+
 # systemd-networkd-wait-online.service times out on riscv64: https://github.com/dracut-ng/dracut/issues/2309
 Tests: 50-network
 Architecture: !armel !armhf !i386 !riscv64
