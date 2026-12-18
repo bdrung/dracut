@@ -175,6 +175,11 @@ Architecture: !armel !armhf !i386 !riscv64
 Restrictions: allow-stderr, needs-root
 Depends: dnsmasq, dracut-network, dracut-test, jq, nvme-cli
 
+Tests: 74-storagetm
+Architecture: !armel !armhf !i386 !riscv64
+Restrictions: allow-stderr, needs-root
+Depends: dracut-network, dracut-test, jq, nvme-cli
+
 Tests: 80-getarg, 83-extractinitrd
 Restrictions: allow-stderr
 Depends: bzip2, cpio, dracut-core, lz4, lzop, xz-utils, zstd
